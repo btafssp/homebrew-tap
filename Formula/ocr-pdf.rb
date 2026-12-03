@@ -1,8 +1,8 @@
 class OcrPdf < Formula
   desc "OCR scanned PDFs from Finder with Kraken"
   homepage "https://github.com/btafssp/ocr-pdf-mac"
-  url "https://github.com/btafssp/ocr-pdf-mac/archive/refs/tags/v0.2.15.tar.gz"
-  sha256 "5a044ea94e3d4a9226735682dabcab924dd60ff898abe6d6a5d58bf0d926c5e9"
+  url "https://github.com/btafssp/ocr-pdf-mac/archive/refs/tags/v0.2.17.tar.gz"
+  sha256 "73e586d50a69a235fb99f163be81beadf1290c917f223c5ae24a9901fddf8479"
   license "GPL-3.0-only"
 
   depends_on arch: :arm64
