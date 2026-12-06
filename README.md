@@ -20,3 +20,7 @@ brew install btafssp/tap/ocr-pdf && ocr-pdf-setup
 VerbaMac and OED are not notarized; on first launch, approve them in System Settings › Privacy & Security ("Open Anyway").
 
 This tap was formerly named `btafssp/verbamac`; GitHub redirects the old name.
+
+## Checks
+
+CI runs `brew test-bot --only-tap-syntax` (Ruby syntax, `brew style`, `brew audit --tap`) on every push and pull request. Run `brew style btafssp/tap` locally before pushing a bump.

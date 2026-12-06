@@ -1,0 +1,14 @@
+name: brew test-bot
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  tap-syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set up Homebrew
+        id: set-up-homebrew
+        uses: Homebrew/actions/setup-homebrew@main
+      - name: Check tap syntax and style
+        run: brew test-bot --only-tap-syntax
